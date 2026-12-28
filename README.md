@@ -1,7 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=220&section=header&text=Yishaq%20Damtew&fontSize=72&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Architect%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast&descSize=18&descAlignY=58&fontColor=ffffff" width="100%" />
-</div>
 
+  <!-- Replace the src below with your generated banner URL from gitskins.com, or upload the image to your repo (e.g., ./banner.png) -->
+  <img src="./banner2.jpeg" alt="Yishaq Damtew Banner" width="100%" />
+  <h3>full-stack engineer</h3>
+</div>
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D2FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+from+Addis+Ababa+%F0%9F%87%AA%F0%9F%87%B9;Building+Platforms+that+Solve+Real+Problems;Java+%7C+Node.js+%7C+React+%7C+.NET+%7C+Python;AI+%7C+Computer+Vision+%7C+Recommender+Systems" alt="Typing SVG" />
 </div>
@@ -18,7 +20,7 @@
 
 ## ⚡ Who Am I?
 
-I'm a **Full Stack Developer** based in **Addis Ababa, Ethiopia**, passionate about building systems that solve real problems — from university management tools and gym platforms to AI-powered recommendation agents and computer vision systems. I move comfortably across the stack: low-level concurrency in Java, scalable REST APIs in Node.js, clean UIs in React, and robust data pipelines across multiple database engines.
+I'm a **Full Stack Developer** based in **Debre Birhan, Ethiopia**, passionate about building systems that solve real problems — from university management tools and gym platforms to AI-powered recommendation agents and computer vision systems. I move comfortably across the stack: low-level concurrency in Java, scalable REST APIs in Node.js, clean UIs in React, and robust data pipelines across multiple database engines.
 
 - 🧠 **Deep Dive:** Thread Synchronization in Java and AI Logical Inference (constraint-based planning).
 - 🐧 **Daily Driver:** Linux Mint — because owning your environment matters.
